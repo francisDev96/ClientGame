@@ -1,0 +1,15 @@
+export const COOLDOWN_ALQUIMIA_FACTOR = 0.25
+export const COOLDOWN_GATHER_BASE = 45
+export const COOLDOWN_GATHER_MIN = 5
+export const FARM_INTERVAL_MS = 25000
+export const CABIN_WORKERS = 5
+export const CABIN_BASE_COST = { coins: 6, stone: 6 }
+export const CABIN_INCREMENT = { coins: 5, stone: 5 }
+export const HORSE_BREED_COST = { leather: 2, wheat: 5 }
+export const BREAD_COST = { wheat: 2 }
+export const BREAD_MIN_WORKERS = 10
+export const UNLOCK_COINS_FOR_BUILDINGS = 2
+export const GATHER_RANGE_OFFSET = 2
+export const MAX_MESSAGES = 5
+export const SAVE_KEY = 'clientGameSave'
+export const GAME_TITLE = 'Alquimia Victoriana'

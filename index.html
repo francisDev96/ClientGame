@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <title>Alquimia Victoriana</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div id="app">
+    <header id="game-header">
+      <h1>Alquimia Victoriana</h1>
+      <div id="game-timer"></div>
+    </header>
+
+    <section id="resources-panel"></section>
+
+    <section id="main-actions">
+      <button id="btn-alchemy" class="btn-primary">Alquimia disponible</button>
+      <button id="btn-gather" class="btn-secondary">Recoger</button>
+    </section>
+
+    <section id="buildings-panel"></section>
+
+    <section id="market-panel"></section>
+
+    <section id="special-actions-panel"></section>
+
+    <section id="save-panel">
+      <button id="btn-save" class="btn-small">Guardar</button>
+      <button id="btn-load" class="btn-small">Cargar</button>
+      <button id="btn-reset" class="btn-small btn-danger">Reiniciar</button>
+    </section>
+
+    <section id="messages-panel">
+      <div id="messages-list"></div>
+    </section>
+
+    <section id="victory-panel" style="display:none;"></section>
+  </div>
+
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
